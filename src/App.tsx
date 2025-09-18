@@ -6,7 +6,7 @@ import HeaderTxt from './compornent/HeaderTxt'
 import ButtonAdd from './compornent/ButtonAdd'
 
 function App() {
-  const [count, setCount] = useState<number>(0);
+  const [, setCount] = useState<number>(0);
 
  return (
     <>
