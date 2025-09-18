@@ -1,5 +1,3 @@
-import { useState } from "react";
-
 export default function HeaderTxt( {title,txtsize,status}: {title: string,txtsize : string,status:boolean} ){
 
 //const [count, setCount] = useState(50)
